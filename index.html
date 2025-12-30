@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conexión Animal - Retratos Espirituales</title>
+    <style>
+        /* Fuentes y reset */
+        body, html {
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #f8e6f0; /* tono rosado suave */
+            color: #4b0a2a; /* vino oscuro */
+        }
+
+        header {
+            background: linear-gradient(90deg, #f6d6e0, #7a0d2e);
+            text-align: center;
+            padding: 50px 20px;
+            color: #fff;
+        }
+
+        header h1 {
+            font-size: 3em;
+            margin: 0;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+
+        header p {
+            font-size: 1.2em;
+            margin-top: 10px;
+            font-style: italic;
+        }
+
+        main {
+            padding: 50px 20px;
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 40px;
+        }
+
+        .card {
+            background: #fff0f5;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 8px 15px rgba(0,0,0,0.2);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 25px rgba(0,0,0,0.3);
+        }
+
+        .card img {
+            width: 100%;
+            display: block;
+        }
+
+        .card-content {
+            padding: 20px;
+            text-align: center;
+        }
+
+        .card-content h3 {
+            margin: 10px 0;
+            font-size: 1.5em;
+            color: #7a0d2e;
+        }
+
+        .card-content p {
+            font-size: 1em;
+            line-height: 1.5;
+            color: #4b0a2a;
+        }
+
+        footer {
+            background: #7a0d2e;
+            color: #fff;
+            text-align: center;
+            padding: 30px 20px;
+            margin-top: 50px;
+        }
+
+        footer p {
+            margin: 0;
+            font-size: 1em;
+        }
+
+        /* Efecto acuarela en títulos */
+        .watercolor {
+            background: linear-gradient(45deg, #f6c1d0, #e53b66, #a10a2c);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        /* Responsividad */
+        @media(max-width: 600px){
+            header h1 {
+                font-size: 2em;
+            }
+
+            main {
+                padding: 30px 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1 class="watercolor">Conexión Animal</h1>
+        <p>Retratos de mascotas y dueños, un vínculo profundo capturado en acuarela</p>
+    </header>
+
+    <main>
+        <div class="gallery">
+            <div class="card">
+                <img src="https://via.placeholder.com/400x300.png?text=Mascota+1" alt="Retrato Mascota 1">
+                <div class="card-content">
+                    <h3>Luna & Sofía</h3>
+                    <p>Un lazo espiritual que se refleja en cada pincelada, lleno de amor y ternura.</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://via.placeholder.com/400x300.png?text=Mascota+2" alt="Retrato Mascota 2">
+                <div class="card-content">
+                    <h3>Max & Daniel</h3>
+                    <p>La conexión entre humano y mascota capturada con acuarelas suaves y cálidas.</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://via.placeholder.com/400x300.png?text=Mascota+3" alt="Retrato Mascota 3">
+                <div class="card-content">
+                    <h3>Mila & Camila</h3>
+                    <p>Cada retrato es un recordatorio de la armonía y el amor que trasciende lo visible.</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://via.placeholder.com/400x300.png?text=Mascota+4" alt="Retrato Mascota 4">
+                <div class="card-content">
+                    <h3>Simba & Valeria</h3>
+                    <p>Momentos de paz y espiritualidad plasmados con delicadeza en acuarela.</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>© 2025 Conexión Animal - Amor y Arte en cada retrato</p>
+    </footer>
+</body>
+</html>
